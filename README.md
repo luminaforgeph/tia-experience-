@@ -28,4 +28,12 @@ npm ci
 npm run dev
 npm run build
 ```
-Vercel uses the existing `vercel.json` Vite configuration.
+Build with Vite. The existing Netlify production site receives the verified static build; the legacy Vercel configuration remains in the repository but is not used for this deployment.
+
+
+## Motion and mobile refinement
+- The existing typographic wordmark receives a brief first-visit reveal; page content reveals on scroll and event imagery settles gently into view.
+- Motion is skipped for `prefers-reduced-motion`; no overlay blocks access to the page.
+- Mobile navigation supports Escape, focus restoration, inert closed-state links, and scroll locking. Form controls use phone-friendly sizing, and either phone or email is accepted as the response contact.
+- The approved TIA logo artwork is not included in this repository. The reveal animates the existing temporary wordmark without changing its design; replace it with the approved artwork when that asset is provided.
+- No form backend or direct message delivery was added.
